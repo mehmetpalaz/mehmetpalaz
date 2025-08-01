@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hi, I'm Mehmet Palaz
 
-<!--
-**mehmetpalaz/mehmetpalaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💼 Senior .NET Engineer | Fintech Expert | Event-Driven Architect
 
-Here are some ideas to get you started:
+I'm a passionate backend engineer with over 15 years of professional experience in designing and building scalable, secure, and high-performance financial systems. I've led and contributed to mission-critical fintech solutions — including P2P payments, international money transfers, banking integrations, and core wallet infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as a **Principal Software Engineer** at [Papara](https://www.papara.com), one of the leading fintech companies in Turkey.
+
+---
+
+### 🔧 Tech Stack & Tools
+
+- **Languages**: C#, .NET 6/7/8, SQL, LINQ
+- **Architectures**: Clean Architecture, DDD, Modular Monolith, Microservices
+- **Messaging**: RabbitMQ, MassTransit
+- **Cloud / DevOps**: Azure, Azure DevOps, Docker, Kubernetes, CI/CD Pipelines
+- **Databases**: SQL Server, PostgreSQL, MongoDB, Redis, Oracle
+- **Observability**: Elasticsearch, Kibana, Newrelic
+
+---
+
+### 📫 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/mehmetpalaz/)  
+- 📧 mehmetpalaz42@gmail.com
+
+---
+
+> 🧠 **Philosophy**  
+> "Even if it breaks, let it break clean — and make it easy to fix."
